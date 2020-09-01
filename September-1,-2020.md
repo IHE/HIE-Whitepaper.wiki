@@ -6,6 +6,7 @@ Agenda:
 * Review tasks in process https://github.com/IHE/HIE-Whitepaper/projects/1
 * chose new tasks and priortize
   * are there some issues that are critical for before public comment, vs could wait until after?
+  * how are we going to do public comment?
 * Discussion of old images to be upgraded
   * [Document sharing profiles](https://ihe.github.io/HIE-Whitepaper/#3-document-sharing-profiles)
     * Data Flow for Data Sharing Models
