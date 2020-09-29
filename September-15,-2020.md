@@ -6,7 +6,8 @@ Agenda
   * more clear instructions at top and bottom on how to provide comments #51
   * new diagrams for the [models](https://github.com/IHE/HIE-Whitepaper#3-document-sharing-profiles) #8
 * Review tasks in process https://github.com/IHE/HIE-Whitepaper/projects/1 
-* chose new tasks and priortize
+* chose new tasks and prioritize
 * discussion and new topics
   * #20 - should we just use no theme? The theme seems to be getting in the way
+    * YES
   * 
